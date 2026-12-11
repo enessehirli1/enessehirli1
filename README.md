@@ -1,4 +1,4 @@
-# Hi, I'm Enes Şehirli 👋
+# Hi, I'm Enes👋
 
 **Senior Computer Engineering student** working on **AI for robotics, computer vision and signal processing**.
 I like taking models out of notebooks and into systems that actually run: on a robot, on a live video stream or on real sensor data.
